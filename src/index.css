@@ -1,39 +1,98 @@
-button{
-    border: none;
-    background-color: transparent;
-    color: white;
-    padding: 10px
-  
-    
-}
-button:hover{
-  background-color: rgb(160, 159, 159);
-  border-radius: 16px;
-  
-  
+
+* {
+  box-sizing: border-box;
 }
 
-.img-logo{
-  width: 50px;
+body {
+  background-color: black;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
 }
-.img-perfil{
-  width: 50px;
+
+button {
+  border: none;
+  background-color: transparent;
+  color: white;
+  padding: 10px;
+  cursor: pointer;
 }
-.container{
-  
+
+button:hover {
+  background-color: rgb(160, 159, 159);
+  border-radius: 16px;
+}
+
+.img-logo {
+  width: 50px;
+  height: auto;
+  object-fit: contain;
+}
+
+.img-perfil {
+  width: 50px;
+  height: auto;
+  object-fit: contain;
+}
+
+.container {
   display: flex;
   align-items: center;
   justify-content: space-around;
+  width: 80%;
+  margin: auto;
 }
 
-.box-btn{
+.box-btn {
   display: flex;
-  
   width: 50%;
   justify-content: space-around;
   align-items: center;
+  gap: 8px;
 }
 
-body{
-  background-color: black;
+@media (max-width: 768px) {
+  .container {
+    width: 100%;
+    padding: 0 12px;
+    justify-content: space-between;
+    gap: 5px;
+  }
+
+  .box-btn {
+    width: auto;
+    flex: 1;
+    justify-content: space-evenly;
+    gap: 2px;
+  }
+
+  .container button {
+    width: auto;
+    padding: 8px 5px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .img-logo {
+    width: 42px;
+  }
+
+  .img-perfil {
+    width: 35px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 380px) {
+  .box-btn {
+    gap: 0;
+  }
+
+  .container button {
+    font-size: 10px;
+    padding: 8px 3px;
+  }
 }

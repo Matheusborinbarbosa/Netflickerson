@@ -1,3 +1,6 @@
+
+/* ---------------- CONTAINER PRINCIPAL ---------------- */
+
 .container {
   display: flex;
   align-items: center;
@@ -10,12 +13,15 @@
 }
 
 /* ---------------- LOGO ---------------- */
+
 .img-logo {
   width: 70px;
   object-fit: contain;
+  flex-shrink: 0;
 }
 
 /* ---------------- BOTÕES ---------------- */
+
 .box-btn {
   display: flex;
   gap: 15px;
@@ -29,6 +35,7 @@
   font-size: 15px;
   cursor: pointer;
   padding: 6px 10px;
+  white-space: nowrap;
   transition: all 0.2s ease;
 }
 
@@ -39,8 +46,10 @@
 }
 
 /* ---------------- PERFIL ---------------- */
+
 .perfil-container {
   position: relative;
+  flex-shrink: 0;
 }
 
 .perfil-button {
@@ -64,11 +73,12 @@
   font-size: 9px;
 }
 
-/* MENU QUE ABRE */
+/* ---------------- MENU DE PERFIS ---------------- */
+
 .menu-perfis {
   position: absolute;
   top: 45px;
-  right: 0; /* Alinhado à direita para não vazar a tela do celular */
+  right: 0;
   left: auto;
   width: 160px;
   background-color: #181818;
@@ -78,7 +88,6 @@
   border-radius: 4px;
 }
 
-/* CADA PERFIL */
 .perfil-opcao {
   display: flex;
   align-items: center;
@@ -117,28 +126,66 @@
   background-color: #333;
 }
 
-/* ---------------- RESPONSIVIDADE (CELULARES) ---------------- */
+/* ---------------- RESPONSIVIDADE ---------------- */
+
 @media (max-width: 768px) {
   .container {
-    padding: 10px 15px; /* Reduz as margens laterais no mobile */
+    padding: 10px 8px;
+    gap: 4px;
   }
 
   .img-logo {
-    width: 50px; /* Diminui levemente a logo */
+    width: 40px;
   }
 
   .box-btn {
-    gap: 8px; /* Reduz o espaço entre os botões */
+    flex: 1;
+    min-width: 0;
+    justify-content: space-evenly;
+    gap: 0;
   }
 
   .box-btn button {
-    font-size: 13px; /* Letras menores para caber na tela */
-    padding: 4px 6px;
+    display: block;
+    font-size: 11px;
+    padding: 6px 3px;
+    white-space: nowrap;
   }
 
-  /* Esconde opções menos usadas em telas muito pequenas se preferir, 
-     ou mantém caso queira exibir tudo de forma compacta */
+  .perfil-container {
+    flex-shrink: 0;
+  }
+
+  .img-perfil {
+    width: 28px;
+    height: 28px;
+  }
+
+  /* Não esconder os botões no celular */
   .desktop-only {
-    display: none; 
+    display: block;
+  }
+}
+
+/* ---------------- CELULARES PEQUENOS ---------------- */
+
+@media (max-width: 380px) {
+  .container {
+    padding: 8px 4px;
+    gap: 2px;
+  }
+
+  .img-logo {
+    width: 32px;
+  }
+
+  .box-btn button {
+    font-size: 9px;
+    padding: 6px 2px;
+  }
+
+  .img-perfil {
+    width: 25px;
+    height: 25px;
   }
 }

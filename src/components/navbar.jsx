@@ -8,19 +8,19 @@ function Navbar() {
   const { logout } = useAuth();
   const navigate = useNavigate();
   const [perfil, setPerfil] = useState({
-    nome: "Carlos",
+    nome: "flamengo prime",
     imagem:
       "https://i.pinimg.com/564x/5b/50/e7/5b50e75d07c726d36f397f6359098f58.jpg",
   });
 
   const perfis = [
     {
-      nome: "Carlos",
+      nome: "Flamengo prime",
       imagem:
         "https://i.pinimg.com/564x/5b/50/e7/5b50e75d07c726d36f397f6359098f58.jpg",
     },
     {
-      nome: "João",
+      nome: "José",
       imagem:
         "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx2D6sCXleGxQ-64l7JUkd_HLC8szG8TjpLh57e4mOSQ&s=10",
     },
@@ -49,8 +49,8 @@ function Navbar() {
       <div className="box-btn">
         <button className="btn-icone">🔍︎</button>
         <button>Início</button>
-        <button className="desktop-only">Séries</button>
-        <button className="desktop-only">Filmes</button>
+        <button className="desktop-only">Esportes</button>
+        <button className="desktop-only">Em Alta</button>
         <button className="desktop-only">Minha Lista</button>
       </div>
 
