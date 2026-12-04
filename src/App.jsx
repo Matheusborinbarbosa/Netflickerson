@@ -21,7 +21,7 @@ function HomePage() {
       destaque:"Quem ganhara o titulo de campeão dos campeões?",
       descrição:"Times de todo o mundo disputam o campeonato para saber qual sera o campeão do mundo",
       imagem: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6506TQ6g-rNMaZRvJTqudrsRwB5z2APyHgAyIQGEtVg&s=10",
-      video: "/videos/interestelar.mp4"
+      video: "/src/assets/YTSave.to_YouTube_Media_LRD3IEyZGYI_FIFA-Club-World-Cup-2025-Official-Intro_001_1080p.mp4"
 
     },
     {
@@ -34,7 +34,7 @@ function HomePage() {
       destaque:"Quem sera o libertador da america?",
       descrição:"Times sul-americanos se enfrentam em uma copa historica em busca da gloria eterna",
       imagem: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIsamz2b29kEOQEYIJoZqcrgv1GCADhYgXn9lHlROFTw&s",
-      video: "/videos/aranhaverso.mp4"
+      video: "/src/assets/YTSave.to_YouTube_Media_ySHLzDVdif4_Intro-Copa-Conmebol-Libertadores-2026_001_1080p.mp4"
     },
     {
       id: 3,
@@ -46,7 +46,7 @@ function HomePage() {
       destaque:"Uma pista, 22 pilotos, um trofeu.",
       descrição:"20 pessoas, 22 pistas, apenas um campeão",
       imagem: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5MdQMzSFdA_yBYuJ56I5hyjcHBBfmY9-2YZca4xgopA&s=10",
-      video: "/videos/the-batman.mp4"
+      video: "/src/assets/YTSave.to_YouTube_Media_Sks_fMr2Yss_New-2026-F1-Opening-Titles_001_1080p.mp4"
     },
     {
       id: 4,
@@ -58,7 +58,7 @@ function HomePage() {
       destaque:"LE BRON PRIMEEEE.",
       descrição:"A NBA é o campeonato de basquete mais importante do mundo e é você que vai ver o campeão!",
       imagem: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlNPrO4YAeqk9AC0xGpLw49ZRrDwAStT-d5h9evazG6w&s=10",
-      video: "/videos/duna.mp4"
+      video: "/src/assets/YTSave.to_YouTube_Media_Zn6kiimEsYc_Chicago-Bulls-Introduction-1997-NBA-Finals-Game-6_001_480p.mp4"
     },
     {
       id: 5,
@@ -68,9 +68,9 @@ function HomePage() {
       duração:"",
       classificacao: "18+",
       destaque:"Por trás da perfeição existe um segredo",
-      descrição:"Patrick Bateman é um executivo bem-sucedido de Nova York que esconde uma personalidade violenta por trás de sua aparência impecável.",
+      descrição:"sla assite os cara correr ai.",
       imagem: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyhj1_XH3TIYKQnJmqSljIGE-k-naa2yfOD2hIOt3t_g&s=10",
-      video: "/videos/psicopata-americano.mp4"
+      video: "src/assets/YTSave.to_YouTube_Media_rOV0OiwgkPY_New-TV-Intro-For-The-2024-Season-I-Qatar-Airways-Qatar-1812-KM-I-FIA-WEC_001_1080p.mp4"
     }
   ];
 

@@ -46,7 +46,7 @@ function Hero({ filme }) {
         <div className="hero-content">
           <div className="netflix-series">
             <span className="netflix-n">Boro</span>
-            <span className="netflix-s">Sports</span>
+            <span className="netflix-s">Sportskjhvu</span>
           </div>
 
           <h1 id="movie-title" className="hero-title">
@@ -75,6 +75,7 @@ function Hero({ filme }) {
               className="play-button"
               onClick={abrirPlayer}
               disabled={!filme.video}
+              
             >
               <Play size={19} fill="currentColor" />
               Reproduzir
