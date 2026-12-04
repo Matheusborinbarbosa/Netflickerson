@@ -1,6 +1,6 @@
 import { useRef } from "react";
 import MovieCard from "./MovieCard";
-import "./MovieList.css";
+import "./Movielist.css";
 
 function MovieList({ filmes, onSelectMovie }) {
   const listaRef = useRef(null);
