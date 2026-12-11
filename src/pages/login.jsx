@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext.jsx";
 import "./login.css";
+import logo from "../assets/borosports.png";
 
 function Login() {
   const [email, setEmail] = useState("");
@@ -33,7 +34,7 @@ function Login() {
   return (
     <div className="login-container">
       <form className="login-card" onSubmit={handleLogin}>
-        <img src="https://agenciapnz.com/wp-content/uploads/Logo-Netflix.png" alt="Netflix" />
+        <img src={logo} alt="Boro Sports" />
         <h1>Entrar</h1>
         <p>Entre na sua conta</p>
 

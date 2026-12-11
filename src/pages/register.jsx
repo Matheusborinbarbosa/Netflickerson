@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext.jsx";
 import "./register.css";
+import logo from "../assets/borosports.png";
 
 function Register() {
   const [nome, setNome] = useState("");
@@ -39,8 +40,8 @@ function Register() {
     <div className="register-container">
       <form className="register-card" onSubmit={handleRegister}>
         <img
-          src="https://agenciapnz.com/wp-content/uploads/Logo-Netflix.png"
-          alt="Netflix"
+          src={logo}
+          alt="Boro Sports"
         />
         <h1>Criar conta</h1>
         <p>Cadastre-se para continuar</p>
